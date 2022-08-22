@@ -1,7 +1,5 @@
 ### You'll need some basic Lua knowledge, even without it, you're welcome to make plugins
 
-### You can skip to the end of the page if you want to know how to do it without a tutorial, it is mostly just for newbies
-
 First make a table:
 ```lua
 local himom = {}
