@@ -14,7 +14,7 @@ himom.Properties = {}
 
 if you prefer to do it inside the brackets:
 ```lua
-local himom = {Name = 'hidad', Properties = {}}
+local himom = {['Name'] = 'hidad', ['Properties'] = {}}
 ```
 
 Then add a 'alias', 'needs_player' and 'func' to the 'Properties' table (do it with the way you like):
